@@ -287,7 +287,7 @@ export default function HomePage() {
           </div>
         )}
 
-        <div className="max-w-7xl mx-auto relative z-10 h-full flex flex-col justify-between py-8">
+        <div className="max-w-7xl mx-auto relative z-10 h-full flex flex-col justify-between py-14">
           {/* Luxury Badge - Top */}
           <motion.div
             initial={{ opacity: 0, y: -20 }}
@@ -305,7 +305,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.8 }}
-              className="flex flex-col sm:flex-row gap-4 justify-center items-center px-4"
+              className="flex flex-col sm:flex-row gap-4 justify-center items-center px-4 mb-20"
             >
               <motion.a
                 href="#projects"
@@ -354,8 +354,18 @@ export default function HomePage() {
       </section>
 
       {/* About Section */}
-      <section className="py-16 md:py-20 px-4 bg-[#0f1f3a]">
-        <div className="max-w-6xl mx-auto">
+      <section className="py-16 md:py-20 px-4 bg-[#0f1f3a] relative overflow-hidden">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img
+            src="/low-angle-view-skyscrapers-scaled.webp"
+            alt="Buildings"
+            className="w-full h-full object-cover opacity-40"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0f1f3a]/70 via-[#0f1f3a]/80 to-[#0f1f3a]" />
+        </div>
+
+        <div className="max-w-6xl mx-auto relative z-10">
           <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
